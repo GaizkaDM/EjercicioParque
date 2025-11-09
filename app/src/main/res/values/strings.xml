@@ -1,0 +1,24 @@
+<resources>
+    <!-- Tus otros textos como "app_name" están aquí -->
+    <string name="app_name">EjercicioParque</string>
+
+    <!-- AÑADE ESTE ARRAY -->
+    <string-array name="horas_array">
+        <item>24h</item>
+        <item>08:00</item>
+        <item>09:00</item>
+        <item>10:00</item>
+        <item>11:00</item>
+        <item>12:00</item>
+        <item>13:00</item>
+        <item>14:00</item>
+        <item>15:00</item>
+        <item>16:00</item>
+        <item>17:00</item>
+        <item>18:00</item>
+        <item>19:00</item>
+        <item>20:00</item>
+        <item>21:00</item>
+        <item>22:00</item>
+    </string-array>
+</resources>
